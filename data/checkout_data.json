@@ -1,0 +1,12 @@
+{
+    "valid_customer": {
+        "first_name": "Emanuel",
+        "last_name": "Lopez",
+        "postal_code": "3000"
+    },
+    "invalid_customer": {
+        "first_name": "Emanuel",
+        "last_name": "Lopez",
+        "postal_code": ""
+    }
+}
